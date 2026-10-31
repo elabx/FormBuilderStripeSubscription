@@ -1,0 +1,17 @@
+{
+  "name": "elabx/form-builder-stripe-subscription",
+  "description": "Price field, custom amount and recurring subscriptions for the Form Builder Stripe action.",
+  "type": "pw-module",
+  "license": "proprietary",
+  "authors": [
+    {
+      "name": "Eduardo San Miguel Garcia",
+      "email": "eduardo@zambezimarketing.com"
+    }
+  ],
+  "minimum-stability": "dev",
+  "require": {
+    "php": ">=7.4",
+    "wireframe-framework/processwire-composer-installer": "^1.1"
+  }
+}

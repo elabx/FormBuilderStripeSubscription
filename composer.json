@@ -2,11 +2,12 @@
   "name": "elabx/form-builder-stripe-subscription",
   "description": "Price field, custom amount and recurring subscriptions for the Form Builder Stripe action.",
   "type": "pw-module",
-  "license": "proprietary",
+  "license": "MIT",
   "authors": [
     {
       "name": "Eduardo San Miguel Garcia",
-      "email": "eduardo@zambezimarketing.com"
+      "email": "abx88as@gmail.com",
+      "homepage": "https://github.com/elabx"
     }
   ],
   "minimum-stability": "dev",
